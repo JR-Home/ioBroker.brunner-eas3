@@ -38,6 +38,7 @@ This adapter is NOT an official product from Ulrich Brunner GmbH. It was develop
 -->
 ### **WORK IN PROGRESS**
 - (copilot) Adapter requires node.js >= 22 now
+- (@GermanBluefox) The used UDP port is reported to js-controller 8, which warns when a port is used twice
 
 ### 1.1.4 (2026-04-14)
 * (JR-HOME) release - some non-functional changes to be compliant to all IOBroker bot checks
