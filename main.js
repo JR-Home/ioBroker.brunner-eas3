@@ -9,6 +9,7 @@
 const utils = require("@iobroker/adapter-core");
 // Require dgram module.
 const dgram = require("node:dgram");
+const { registerUsedResource } = require("./lib/usedResources");
 
 // Load your modules here, e.g.:
 // const fs = require("node:fs");
@@ -327,6 +328,7 @@ class BrunnerEas3 extends utils.Adapter {
 			// Get and print udp server listening ip address and port number in log console.
 			var address = this.server?.address();
 			this.log.debug(`UDP Server started and listening on ${address?.address}:${address?.port}`);
+			registerUsedResource(this, "udpPort", { port: Number(this.config.EASPortNumber) }).catch(() => {});
 		});
 
 		this.log.debug(`Bind UDP successfully done`);
