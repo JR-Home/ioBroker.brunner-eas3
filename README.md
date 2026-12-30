@@ -56,7 +56,7 @@ This adapter is NOT an official product from Ulrich Brunner GmbH. It was develop
 ## License
 MIT License
 
-Copyright (c) 2026 JR-Home 
+Copyright (c) 2026-2027 JR-Home 
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
